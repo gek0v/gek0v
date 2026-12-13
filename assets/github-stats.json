@@ -2,8 +2,8 @@
   "username": "gek0v",
   "checkedOn": "2026-12-13",
   "publicRepos": 16,
-  "totalReleases": 40,
-  "totalDownloads": 688,
+  "totalReleases": 42,
+  "totalDownloads": 695,
   "stars": 0,
   "repositories": [
     {
@@ -38,14 +38,14 @@
     },
     {
       "name": "open-parcels",
-      "releases": 3,
-      "downloads": 24,
-      "excludedDownloads": 2
+      "releases": 4,
+      "downloads": 30,
+      "excludedDownloads": 3
     },
     {
       "name": "open-parcels-app",
-      "releases": 16,
-      "downloads": 31,
+      "releases": 17,
+      "downloads": 32,
       "excludedDownloads": 0
     },
     {
