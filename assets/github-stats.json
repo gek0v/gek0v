@@ -1,15 +1,21 @@
 {
   "username": "gek0v",
   "checkedOn": "2026-12-13",
-  "publicRepos": 16,
-  "totalReleases": 44,
-  "totalDownloads": 695,
+  "publicRepos": 17,
+  "totalReleases": 47,
+  "totalDownloads": 714,
   "stars": 0,
   "repositories": [
     {
       "name": "7tv-whatsapp",
-      "releases": 10,
-      "downloads": 18,
+      "releases": 12,
+      "downloads": 28,
+      "excludedDownloads": 0
+    },
+    {
+      "name": "discoscope",
+      "releases": 1,
+      "downloads": 3,
       "excludedDownloads": 0
     },
     {
@@ -39,8 +45,8 @@
     {
       "name": "open-parcels",
       "releases": 5,
-      "downloads": 30,
-      "excludedDownloads": 3
+      "downloads": 36,
+      "excludedDownloads": 4
     },
     {
       "name": "open-parcels-app",
