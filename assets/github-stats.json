@@ -1,9 +1,9 @@
 {
   "username": "gek0v",
-  "checkedOn": "2026-12-20",
+  "checkedOn": "2026-12-21",
   "publicRepos": 17,
-  "totalReleases": 48,
-  "totalDownloads": 724,
+  "totalReleases": 49,
+  "totalDownloads": 738,
   "stars": 1,
   "repositories": [
     {
@@ -14,9 +14,9 @@
     },
     {
       "name": "discoscope",
-      "releases": 1,
-      "downloads": 3,
-      "excludedDownloads": 0
+      "releases": 2,
+      "downloads": 17,
+      "excludedDownloads": 1
     },
     {
       "name": "GoPlan",
